@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="grid animate">
+    {% for p in plans %}
+    <div class="card glass">
+        <h2>{{ p.name }}</h2>
+        <h1>Rs {{ p.price }}</h1>
+        <p>{{ p.desc }}</p>
+        <button class="cta">Choose Plan</button>
+    </div>
+    {% endfor %}
+</section>
+
+{% endblock %}

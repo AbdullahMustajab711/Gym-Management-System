@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>GymPro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script defer src="{{ url_for('static', filename='js/main.js') }}"></script>
+</head>
+<body>
+
+<header class="nav glass">
+    <div class="logo">GYMPRO</div>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/members">Members</a>
+        <a href="/plans">Plans</a>
+        <a href="/login">Login</a>
+        <button id="themeToggle">🌙</button>
+    </nav>
+</header>
+
+{% block content %}{% endblock %}
+
+<footer>© 2025 GymPro</footer>
+
+</body>
+</html>

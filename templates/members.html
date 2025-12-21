@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="container animate">
+
+<form class="glass form">
+    <h2>Add Member</h2>
+    <input name="name" placeholder="Full Name" required>
+    <input name="age" placeholder="Age" required>
+    <select name="plan">
+        {% for p in plans %}
+        <option>{{ p.name }}</option>
+        {% endfor %}
+    </select>
+    <button class="cta">Add Member</button>
+</form>
+
+<div class="grid">
+    {% for m in members %}
+    <div class="card glass">
+        <h3>{{ m.name }}</h3>
+        <p>Age: {{ m.age }}</p>
+        <span class="tag">{{ m.plan }}</span>
+    </div>
+    {% endfor %}
+</div>
+
+</section>
+
+{% endblock %}

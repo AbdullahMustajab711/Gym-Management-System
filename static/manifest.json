@@ -1,0 +1,8 @@
+{
+  "name": "GymPro",
+  "short_name": "GymPro",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#ff7a18",
+  "background_color": "#0a0a0a"
+}
